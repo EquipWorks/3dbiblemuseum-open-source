@@ -29,7 +29,7 @@ El sitio, la audioguía y las películas están en nueve idiomas: inglés, hebre
 
 ## Abrir un modelo
 
-En la [página principal del repositorio](https://github.com/leveo/3dbiblemuseum-open-source), pulsa **Code › Download ZIP** para descargar todos los modelos (unos 200 MB). No necesitas Git. Si solo quieres un archivo, elígelo en la tabla de arriba y pulsa **Download raw file**. Usa Blender 5.2 o una versión posterior. Las texturas van incluidas en cada archivo de edificio. El archivo con el entorno está vinculado al del edificio que tiene al lado, así que guarda los dos en la misma carpeta.
+En la [página principal del repositorio](https://github.com/EquipWorks/3dbiblemuseum-open-source), pulsa **Code › Download ZIP** para descargar todos los modelos (unos 200 MB). No necesitas Git. Si solo quieres un archivo, elígelo en la tabla de arriba y pulsa **Download raw file**. Usa Blender 5.2 o una versión posterior. Las texturas van incluidas en cada archivo de edificio. El archivo con el entorno está vinculado al del edificio que tiene al lado, así que guarda los dos en la misma carpeta.
 
 - Una unidad equivale a un metro y el eje Z apunta hacia arriba.
 - Las colecciones (collections) separan las partes reconstruidas de los añadidos hipotéticos y de los elementos expositivos.
@@ -57,7 +57,7 @@ Nos gustaría que los especialistas pusieran a prueba estos modelos. Si trabajas
 - **Corregir.** Dinos qué está mal y qué fuente lo demuestra.
 - **Contribuir.** Aporta una publicación que se nos haya escapado, tu propia investigación, una lectura mejor de un plano o una idea para un nuevo lugar.
 
-[Abre una incidencia (issue)](https://github.com/leveo/3dbiblemuseum-open-source/issues/new) e indica el modelo, el `id` del objeto y una fuente que podamos consultar. Para escribirnos en privado, usa el [formulario del sitio](https://3dbiblemuseum.org/about?lang=es&kind=review#contribute) o la dirección [contributions@3dbiblemuseum.org](mailto:contributions@3dbiblemuseum.org).
+[Abre una incidencia (issue)](https://github.com/EquipWorks/3dbiblemuseum-open-source/issues/new) e indica el modelo, el `id` del objeto y una fuente que podamos consultar. Para escribirnos en privado, usa el [formulario del sitio](https://3dbiblemuseum.org/about?lang=es&kind=review#contribute) o la dirección [contributions@3dbiblemuseum.org](mailto:contributions@3dbiblemuseum.org).
 
 En el modo [Investigar](https://3dbiblemuseum.org/jerusalem?lang=es&audience=research) del Segundo Templo, cada parte muestra en qué se basa, las otras interpretaciones y lo que aún se desconoce. [El museo](https://3dbiblemuseum.org/about?lang=es) explica cómo trabajamos y qué hizo la IA.
 
@@ -77,7 +77,7 @@ Los modelos, las texturas y las imágenes de vista previa se publican con la lic
 
 Un crédito que puedes copiar:
 
-> 3dbiblemuseum, CC BY-SA 4.0, https://github.com/leveo/3dbiblemuseum-open-source
+> 3dbiblemuseum, CC BY-SA 4.0, https://github.com/EquipWorks/3dbiblemuseum-open-source
 
 **Las imágenes y los vídeos solo necesitan el crédito.** Es un permiso adicional que damos: lo que renderices a partir de los modelos, como una diapositiva, un vídeo o una página impresa, no tiene que llevar la misma licencia.
 
