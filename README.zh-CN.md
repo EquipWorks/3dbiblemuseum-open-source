@@ -1,12 +1,28 @@
+<p align="center">
+  <a href="https://equipworks.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EquipWorks/.github/main/banners/3dbiblemuseum-open-source-dark.webp">
+      <img src="https://raw.githubusercontent.com/EquipWorks/.github/main/banners/3dbiblemuseum-open-source-light.webp" width="100%" alt="3D Bible Museum, an EquipWorks project">
+    </picture>
+  </a>
+</p>
+
 # 3D 圣经博物馆 · 开源 Blender 模型
 
 <p align="center"><a href="README.md">English</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b></p>
 
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue.svg)](LICENSE)
+<p align="center">
+  <a href="https://3dbiblemuseum.org/cn"><b>参观展馆</b></a> ·
+  <a href="https://3dbiblemuseum.org/jerusalem?lang=zh-CN">走进第二圣殿</a> ·
+  <a href="#审核指正与贡献">审核、指正与贡献</a> ·
+  <a href="https://equipworks.org/cn">EquipWorks</a>
+</p>
 
-圣经与早期教会历史地点的可编辑 Blender 模型。模型引用的每一份资料都附有署名和原始链接。线上展馆 **[3dbiblemuseum.org](https://3dbiblemuseum.org/cn)** 用的就是这些模型。
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-317c67?labelColor=143c35)](LICENSE)
+[![Museum in nine languages](https://img.shields.io/badge/museum-9%20languages-317c67?labelColor=143c35)](https://3dbiblemuseum.org)
+[![Blender 5.2 or later](https://img.shields.io/badge/Blender-5.2%2B-416889?labelColor=143c35)](https://www.blender.org/download/)
 
-**[参观展馆](https://3dbiblemuseum.org/cn)** · **[走进第二圣殿](https://3dbiblemuseum.org/jerusalem?lang=zh-CN)** · **[审核、指正与贡献](#审核指正与贡献)**
+**圣经与早期教会历史地点的可编辑 Blender 模型**。模型引用的每一份资料都附有署名和原始链接。线上展馆 **[3dbiblemuseum.org](https://3dbiblemuseum.org/cn)** 用的就是这些模型。
 
 ![第二圣殿的殿廊与内院](previews/second-temple.jpg)
 
@@ -65,6 +81,10 @@
 
 如果你愿意，我们会把你的名字写入署名。你提交的内容仍归你所有。提交即表示你同意我们把它用于展览、出版物和这些模型，适用它们各自的许可。
 
+## 安全
+
+发现网站或文件有安全问题时，请用 [GitHub 的私密报告表单](https://github.com/EquipWorks/3dbiblemuseum-open-source/security/advisories/new)私下告诉我们，不要发在公开的 issue 里。
+
 ## 许可
 
 Copyright (C) 2026 3dbiblemuseum.
@@ -84,3 +104,9 @@ Copyright (C) 2026 3dbiblemuseum.
 以上说明不构成法律意见，以 [`LICENSE`](LICENSE) 为准。
 
 署名中的资料属于各自的作者，适用各自的许可条件。每个 `.blend` 里都有名为 `LICENCE AND CREDITS` 的文本块，内容是同一份署名。
+
+## 关于 EquipWorks
+
+3D 圣经博物馆是 [EquipWorks](https://equipworks.org/cn) 的项目。EquipWorks 是一个以 AI 为原生开发方式的基督教技术事工，以免费和开源技术装备教会、基督教事工及个人，共同服事神的国度，目前仍处于组织筹建阶段。
+
+[作品集](https://equipworks.org/cn/portfolio) · [如何工作](https://equipworks.org/cn/how-we-work) · [参与其中](https://equipworks.org/cn/get-involved)

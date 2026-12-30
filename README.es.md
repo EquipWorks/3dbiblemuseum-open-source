@@ -1,12 +1,28 @@
+<p align="center">
+  <a href="https://equipworks.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EquipWorks/.github/main/banners/3dbiblemuseum-open-source-dark.webp">
+      <img src="https://raw.githubusercontent.com/EquipWorks/.github/main/banners/3dbiblemuseum-open-source-light.webp" width="100%" alt="3D Bible Museum, an EquipWorks project">
+    </picture>
+  </a>
+</p>
+
 # Museo Bíblico 3D · Modelos abiertos de Blender
 
 <p align="center"><a href="README.md">English</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.de.md">Deutsch</a> · <b>Español</b> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue.svg)](LICENSE)
+<p align="center">
+  <a href="https://3dbiblemuseum.org/?lang=es"><b>Visitar el museo</b></a> ·
+  <a href="https://3dbiblemuseum.org/jerusalem?lang=es">Recorrer el Segundo Templo</a> ·
+  <a href="#comprobar-corregir-o-contribuir">Comprobar, corregir o contribuir</a> ·
+  <a href="https://equipworks.org">EquipWorks</a>
+</p>
 
-Modelos editables de Blender de lugares de la Biblia y de los primeros siglos de la historia de la Iglesia. Cada obra citada lleva su crédito y un enlace al original. Son los modelos del museo en línea **[3dbiblemuseum.org](https://3dbiblemuseum.org/?lang=es)**.
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-317c67?labelColor=143c35)](LICENSE)
+[![Museum in nine languages](https://img.shields.io/badge/museum-9%20languages-317c67?labelColor=143c35)](https://3dbiblemuseum.org)
+[![Blender 5.2 or later](https://img.shields.io/badge/Blender-5.2%2B-416889?labelColor=143c35)](https://www.blender.org/download/)
 
-**[Visitar el museo](https://3dbiblemuseum.org/?lang=es)** · **[Recorrer el Segundo Templo](https://3dbiblemuseum.org/jerusalem?lang=es)** · **[Comprobar, corregir o contribuir](#comprobar-corregir-o-contribuir)**
+**Modelos editables de Blender de lugares de la Biblia y de los primeros siglos de la historia de la Iglesia.** Cada obra citada lleva su crédito y un enlace al original. Son los modelos del museo en línea **[3dbiblemuseum.org](https://3dbiblemuseum.org/?lang=es)**.
 
 ![El vestíbulo y el atrio interior del Segundo Templo](previews/second-temple.jpg)
 
@@ -65,6 +81,10 @@ En el modo [Investigar](https://3dbiblemuseum.org/jerusalem?lang=es&audience=res
 
 Si lo deseas, te nombramos en los créditos. Lo que envías sigue siendo tuyo. Al enviarlo, nos permites usarlo en las exposiciones, en nuestras publicaciones y en estos modelos, según la licencia de cada uno.
 
+## Seguridad
+
+Informa de un problema de seguridad del sitio o de los archivos en privado, con el [formulario privado de GitHub](https://github.com/EquipWorks/3dbiblemuseum-open-source/security/advisories/new), no en una incidencia pública.
+
 ## Licencia
 
 Copyright (C) 2026 3dbiblemuseum.
@@ -84,3 +104,9 @@ Un crédito que puedes copiar:
 Este resumen no es asesoramiento jurídico. El texto válido es el de [`LICENSE`](LICENSE).
 
 Las obras de los créditos pertenecen a sus autores y conservan sus propias condiciones. Cada `.blend` contiene los mismos créditos en un bloque de texto llamado `LICENCE AND CREDITS`.
+
+## Acerca de EquipWorks
+
+El Museo Bíblico 3D es un proyecto de [EquipWorks](https://equipworks.org), un ministerio cristiano de tecnología nativo en IA que equipa a iglesias, ministerios cristianos y personas con tecnología gratuita y de código abierto para servir al Reino de Dios. EquipWorks está en su etapa de formación como organización.
+
+[Todos los proyectos](https://equipworks.org/portfolio) · [Cómo trabajamos](https://equipworks.org/how-we-work) · [Participar](https://equipworks.org/get-involved)

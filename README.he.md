@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://equipworks.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EquipWorks/.github/main/banners/3dbiblemuseum-open-source-dark.webp">
+      <img src="https://raw.githubusercontent.com/EquipWorks/.github/main/banners/3dbiblemuseum-open-source-light.webp" width="100%" alt="3D Bible Museum, an EquipWorks project">
+    </picture>
+  </a>
+</p>
+
 <div dir="rtl">
 
 # מוזיאון כתבי הקודש בתלת־ממד · דגמי Blender פתוחים
@@ -6,13 +15,20 @@
 
 <p align="center"><a href="README.md">English</a> · <b>עברית</b> · <a href="README.el.md">Ελληνικά</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue.svg)](LICENSE)
+<p align="center">
+  <a href="https://3dbiblemuseum.org/?lang=he"><b>לביקור במוזיאון</b></a> ·
+  <a href="https://3dbiblemuseum.org/jerusalem?lang=he">לסיור בבית המקדש השני</a> ·
+  <a href="#בדיקה-תיקון-ותרומה">בדיקה, תיקון ותרומה</a> ·
+  <a href="https://equipworks.org">EquipWorks</a>
+</p>
+
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-317c67?labelColor=143c35)](LICENSE)
+[![Museum in nine languages](https://img.shields.io/badge/museum-9%20languages-317c67?labelColor=143c35)](https://3dbiblemuseum.org)
+[![Blender 5.2 or later](https://img.shields.io/badge/Blender-5.2%2B-416889?labelColor=143c35)](https://www.blender.org/download/)
 
 <div dir="rtl">
 
-דגמי Blender ניתנים לעריכה של מקומות הנזכרים בכתבי הקודש ובראשית תולדות הכנסייה. לכל מקור שהדגמים נשענים עליו מצורפים ייחוס וקישור למקור עצמו. אלה הדגמים שמוצגים במוזיאון המקוון **[3dbiblemuseum.org](https://3dbiblemuseum.org/?lang=he)**.
-
-**[לביקור במוזיאון](https://3dbiblemuseum.org/?lang=he)** · **[לסיור בבית המקדש השני](https://3dbiblemuseum.org/jerusalem?lang=he)** · **[בדיקה, תיקון ותרומה](#בדיקה-תיקון-ותרומה)**
+**דגמי Blender ניתנים לעריכה של מקומות הנזכרים בכתבי הקודש ובראשית תולדות הכנסייה.** לכל מקור שהדגמים נשענים עליו מצורפים ייחוס וקישור למקור עצמו. אלה הדגמים שמוצגים במוזיאון המקוון **[3dbiblemuseum.org](https://3dbiblemuseum.org/?lang=he)**.
 
 ![האולם והעזרה של בית המקדש השני](previews/second-temple.jpg)
 
@@ -71,6 +87,10 @@
 
 אם תרצו, נציין את שמכם ברשימת הייחוס. מה ששלחתם נשאר שלכם. בשליחה אתם מרשים לנו להשתמש בו בתערוכות, בפרסומים שלנו ובדגמים האלה, בהתאם לרישיון של כל אחד מהם.
 
+## אבטחה
+
+אנא דווחו על בעיית אבטחה באתר או בקבצים באופן פרטי, דרך [טופס הדיווח הפרטי של GitHub](https://github.com/EquipWorks/3dbiblemuseum-open-source/security/advisories/new), ולא בפנייה ציבורית.
+
 ## רישיון
 
 Copyright (C) 2026 3dbiblemuseum.
@@ -90,5 +110,11 @@ Copyright (C) 2026 3dbiblemuseum.
 הסיכום הזה אינו ייעוץ משפטי. הנוסח המחייב נמצא בקובץ [`LICENSE`](LICENSE).
 
 היצירות שברשימות הייחוס שייכות ליוצריהן וכפופות לתנאים שלהן. בכל קובץ <code dir="ltr">.blend</code> נמצאות אותן רשימות ייחוס, בבלוק טקסט בשם <code dir="ltr">LICENCE AND CREDITS</code>.
+
+## על EquipWorks
+
+מוזיאון כתבי הקודש בתלת־ממד הוא פרויקט של [EquipWorks](https://equipworks.org), שירות טכנולוגי נוצרי מבוסס בינה מלאכותית, המצייד קהילות, שירותים נוצריים ויחידים בטכנולוגיה חינמית ובקוד פתוח כדי לשרת את מלכות האלוהים. EquipWorks נמצא בשלב ההקמה הארגונית.
+
+[כל הפרויקטים](https://equipworks.org/portfolio) · [איך אנחנו עובדים](https://equipworks.org/how-we-work) · [להשתתף](https://equipworks.org/get-involved)
 
 </div>

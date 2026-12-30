@@ -1,12 +1,28 @@
+<p align="center">
+  <a href="https://equipworks.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EquipWorks/.github/main/banners/3dbiblemuseum-open-source-dark.webp">
+      <img src="https://raw.githubusercontent.com/EquipWorks/.github/main/banners/3dbiblemuseum-open-source-light.webp" width="100%" alt="3D Bible Museum, an EquipWorks project">
+    </picture>
+  </a>
+</p>
+
 # Τρισδιάστατο Μουσείο της Βίβλου · Ανοιχτά μοντέλα Blender
 
 <p align="center"><a href="README.md">English</a> · <a href="README.he.md">עברית</a> · <b>Ελληνικά</b> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue.svg)](LICENSE)
+<p align="center">
+  <a href="https://3dbiblemuseum.org/?lang=el"><b>Επισκεφθείτε το μουσείο</b></a> ·
+  <a href="https://3dbiblemuseum.org/jerusalem?lang=el">Περιηγηθείτε στον Δεύτερο Ναό</a> ·
+  <a href="#έλεγχος-διόρθωση-και-συνεισφορά">Έλεγχος, διόρθωση και συνεισφορά</a> ·
+  <a href="https://equipworks.org">EquipWorks</a>
+</p>
 
-Επεξεργάσιμα μοντέλα Blender για τόπους της Βίβλου και της πρώιμης εκκλησιαστικής ιστορίας. Για κάθε έργο στο οποίο παραπέμπουν αναφέρεται ο δημιουργός και δίνεται σύνδεσμος προς το πρωτότυπο. Είναι τα μοντέλα του διαδικτυακού μουσείου **[3dbiblemuseum.org](https://3dbiblemuseum.org/?lang=el)**.
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-317c67?labelColor=143c35)](LICENSE)
+[![Museum in nine languages](https://img.shields.io/badge/museum-9%20languages-317c67?labelColor=143c35)](https://3dbiblemuseum.org)
+[![Blender 5.2 or later](https://img.shields.io/badge/Blender-5.2%2B-416889?labelColor=143c35)](https://www.blender.org/download/)
 
-**[Επισκεφθείτε το μουσείο](https://3dbiblemuseum.org/?lang=el)** · **[Περιηγηθείτε στον Δεύτερο Ναό](https://3dbiblemuseum.org/jerusalem?lang=el)** · **[Έλεγχος, διόρθωση και συνεισφορά](#έλεγχος-διόρθωση-και-συνεισφορά)**
+**Επεξεργάσιμα μοντέλα Blender για τόπους της Βίβλου και της πρώιμης εκκλησιαστικής ιστορίας.** Για κάθε έργο στο οποίο παραπέμπουν αναφέρεται ο δημιουργός και δίνεται σύνδεσμος προς το πρωτότυπο. Είναι τα μοντέλα του διαδικτυακού μουσείου **[3dbiblemuseum.org](https://3dbiblemuseum.org/?lang=el)**.
 
 ![Ο πρόναος και η εσωτερική αυλή του Δεύτερου Ναού](previews/second-temple.jpg)
 
@@ -65,6 +81,10 @@
 
 Αν το επιθυμείτε, αναφέρουμε το όνομά σας στους συντελεστές. Ό,τι στέλνετε παραμένει δικό σας. Με την αποστολή μάς επιτρέπετε να το χρησιμοποιήσουμε στις εκθέσεις, στις δημοσιεύσεις μας και σε αυτά τα μοντέλα, σύμφωνα με την άδεια που ισχύει για το καθένα.
 
+## Ασφάλεια
+
+Αναφέρετε ένα πρόβλημα ασφάλειας στον ιστότοπο ή στα αρχεία ιδιωτικά, μέσω της [ιδιωτικής φόρμας αναφοράς του GitHub](https://github.com/EquipWorks/3dbiblemuseum-open-source/security/advisories/new), και όχι σε δημόσιο issue.
+
 ## Άδεια χρήσης
 
 Copyright (C) 2026 3dbiblemuseum.
@@ -84,3 +104,9 @@ Copyright (C) 2026 3dbiblemuseum.
 Αυτή η περίληψη δεν αποτελεί νομική συμβουλή. Ισχύει το κείμενο του αρχείου [`LICENSE`](LICENSE).
 
 Τα έργα που αναφέρονται ανήκουν στους δημιουργούς τους και διατηρούν τους δικούς τους όρους. Κάθε αρχείο `.blend` περιέχει τις ίδιες αναφορές σε ένα μπλοκ κειμένου με το όνομα `LICENCE AND CREDITS`.
+
+## Σχετικά με το EquipWorks
+
+Το Τρισδιάστατο Μουσείο της Βίβλου είναι έργο του [EquipWorks](https://equipworks.org), μιας χριστιανικής διακονίας τεχνολογίας με βάση την τεχνητή νοημοσύνη, που εφοδιάζει εκκλησίες, χριστιανικές διακονίες και άτομα με δωρεάν τεχνολογία και τεχνολογία ανοιχτού κώδικα για να υπηρετούν τη Βασιλεία του Θεού. Το EquipWorks βρίσκεται στο στάδιο της οργανωτικής του ίδρυσης.
+
+[Όλα τα έργα](https://equipworks.org/portfolio) · [Πώς εργαζόμαστε](https://equipworks.org/how-we-work) · [Συμμετοχή](https://equipworks.org/get-involved)
