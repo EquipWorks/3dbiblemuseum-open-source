@@ -29,7 +29,7 @@
 
 ## 開啟模型
 
-在[儲存庫首頁](https://github.com/leveo/3dbiblemuseum-open-source)點選 **Code › Download ZIP**，可以一次下載全部模型（約 200 MB），不需要會用 Git。只要一個檔案時，在上表選取它，再點選 **Download raw file**。請使用 Blender 5.2 或更新的版本。材質貼圖已打包在建築檔案裡。檔名帶有 `surroundings` 的檔案會連結旁邊的建築檔案，兩者須放在同一個資料夾。
+在[儲存庫首頁](https://github.com/EquipWorks/3dbiblemuseum-open-source)點選 **Code › Download ZIP**，可以一次下載全部模型（約 200 MB），不需要會用 Git。只要一個檔案時，在上表選取它，再點選 **Download raw file**。請使用 Blender 5.2 或更新的版本。材質貼圖已打包在建築檔案裡。檔名帶有 `surroundings` 的檔案會連結旁邊的建築檔案，兩者須放在同一個資料夾。
 
 - 1 個單位等於 1 公尺，Z 軸朝上。
 - 集合（collections）把復原部分、推測補配和展示部件分開。
@@ -57,7 +57,7 @@
 - **指正。** 指出哪裡有誤，以及哪份資料可以證明。
 - **貢獻。** 提供我們漏掉的論文、你自己的研究、對平面圖更好的解讀，或是新地點的建議。
 
-請[提交 issue](https://github.com/leveo/3dbiblemuseum-open-source/issues/new)，寫明模型、物件的 `id` 和可以查證的出處。不想公開的話，可以使用[網站表單](https://3dbiblemuseum.org/about?lang=zh-TW&kind=review#contribute)，或寫信到 [contributions@3dbiblemuseum.org](mailto:contributions@3dbiblemuseum.org)。
+請[提交 issue](https://github.com/EquipWorks/3dbiblemuseum-open-source/issues/new)，寫明模型、物件的 `id` 和可以查證的出處。不想公開的話，可以使用[網站表單](https://3dbiblemuseum.org/about?lang=zh-TW&kind=review#contribute)，或寫信到 [contributions@3dbiblemuseum.org](mailto:contributions@3dbiblemuseum.org)。
 
 第二聖殿的[研究模式](https://3dbiblemuseum.org/jerusalem?lang=zh-TW&audience=research)逐件列出依據、其他解讀和未知之處。[關於本館](https://3dbiblemuseum.org/about?lang=zh-TW)說明我們的做法和 AI 的分工。
 
@@ -77,7 +77,7 @@ Copyright (C) 2026 3dbiblemuseum.
 
 可以直接複製的署名：
 
-> 3dbiblemuseum, CC BY-SA 4.0, https://github.com/leveo/3dbiblemuseum-open-source
+> 3dbiblemuseum, CC BY-SA 4.0, https://github.com/EquipWorks/3dbiblemuseum-open-source
 
 **圖片和影片只需署名。** 這是我們額外給予的許可：用模型算繪出來的內容，例如投影片、影片或印刷頁，不必採用相同條款。
 

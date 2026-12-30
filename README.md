@@ -57,7 +57,7 @@ We would like specialists to test these models. If you work in archaeology, anci
 - **Correct.** Tell us what is wrong and which source shows it.
 - **Contribute.** Bring a publication we missed, your own research, a better reading of a plan, or an idea for a new place.
 
-Please [open an issue](https://github.com/leveo/3dbiblemuseum-open-source/issues/new) with the model, the object `id` and a source we can check. To write privately, use the [form on the site](https://3dbiblemuseum.org/about?kind=review#contribute) or email [contributions@3dbiblemuseum.org](mailto:contributions@3dbiblemuseum.org).
+Please [open an issue](https://github.com/EquipWorks/3dbiblemuseum-open-source/issues/new) with the model, the object `id` and a source we can check. To write privately, use the [form on the site](https://3dbiblemuseum.org/about?kind=review#contribute) or email [contributions@3dbiblemuseum.org](mailto:contributions@3dbiblemuseum.org).
 
 In the [Research view](https://3dbiblemuseum.org/jerusalem?lang=en&audience=research) of the Second Temple, each part shows its evidence, the other readings and what is still unknown. [How we work](https://3dbiblemuseum.org/about) explains our method and what AI did.
 
@@ -77,7 +77,7 @@ The models, textures and previews are licensed under [Creative Commons Attributi
 
 A credit line you can copy:
 
-> 3dbiblemuseum, CC BY-SA 4.0, https://github.com/leveo/3dbiblemuseum-open-source
+> 3dbiblemuseum, CC BY-SA 4.0, https://github.com/EquipWorks/3dbiblemuseum-open-source
 
 **Pictures and videos need only the credit line.** As an extra permission from us, anything you render from the models, such as a slide, a video or a printed page, does not have to carry the same licence.
 

@@ -35,7 +35,7 @@
 
 ## פתיחת דגם
 
-ב[דף הראשי של המאגר](https://github.com/leveo/3dbiblemuseum-open-source) לחצו על **Code › Download ZIP** כדי להוריד את כל הדגמים (כ־200 מגה־בייט). אין צורך ב־Git. להורדת קובץ יחיד בחרו בו בטבלה שלמעלה ולחצו על **Download raw file**. יש להשתמש ב־Blender 5.2 או בגרסה חדשה יותר. המרקמים ארוזים בתוך כל קובץ מבנה. קובץ הסביבה מקושר לקובץ המבנה שלצידו, ולכן יש לשמור את שניהם באותה תיקייה.
+ב[דף הראשי של המאגר](https://github.com/EquipWorks/3dbiblemuseum-open-source) לחצו על **Code › Download ZIP** כדי להוריד את כל הדגמים (כ־200 מגה־בייט). אין צורך ב־Git. להורדת קובץ יחיד בחרו בו בטבלה שלמעלה ולחצו על **Download raw file**. יש להשתמש ב־Blender 5.2 או בגרסה חדשה יותר. המרקמים ארוזים בתוך כל קובץ מבנה. קובץ הסביבה מקושר לקובץ המבנה שלצידו, ולכן יש לשמור את שניהם באותה תיקייה.
 
 - יחידה אחת היא מטר אחד, וציר Z פונה כלפי מעלה.
 - האוספים (collections) מפרידים בין החלקים המשוחזרים, התוספות המשוערות ופריטי התצוגה.
@@ -63,7 +63,7 @@
 - **תיקון.** כתבו לנו מה שגוי ואיזה מקור מראה זאת.
 - **תרומה.** הביאו פרסום שלא הכרנו, מחקר משלכם, קריאה טובה יותר של תוכנית או רעיון למקום נוסף.
 
-אנא [פתחו פנייה (issue)](https://github.com/leveo/3dbiblemuseum-open-source/issues/new) וציינו את הדגם, את ה־<code dir="ltr">id</code> של האובייקט ומקור שנוכל לבדוק. לפנייה פרטית השתמשו ב[טופס שבאתר](https://3dbiblemuseum.org/about?lang=he&kind=review#contribute) או כתבו אל [contributions@3dbiblemuseum.org](mailto:contributions@3dbiblemuseum.org).
+אנא [פתחו פנייה (issue)](https://github.com/EquipWorks/3dbiblemuseum-open-source/issues/new) וציינו את הדגם, את ה־<code dir="ltr">id</code> של האובייקט ומקור שנוכל לבדוק. לפנייה פרטית השתמשו ב[טופס שבאתר](https://3dbiblemuseum.org/about?lang=he&kind=review#contribute) או כתבו אל [contributions@3dbiblemuseum.org](mailto:contributions@3dbiblemuseum.org).
 
 ב[מצב המחקר](https://3dbiblemuseum.org/jerusalem?lang=he&audience=research) של בית המקדש השני מוצגים לכל חלק העדויות, הפירושים האחרים ומה שעדיין אינו ידוע. בעמוד [אודות](https://3dbiblemuseum.org/about?lang=he) מוסבר איך אנחנו עובדים ומה נעשה בעזרת בינה מלאכותית.
 
@@ -83,7 +83,7 @@ Copyright (C) 2026 3dbiblemuseum.
 
 שורת ייחוס שאפשר להעתיק:
 
-> 3dbiblemuseum, CC BY-SA 4.0, https://github.com/leveo/3dbiblemuseum-open-source
+> 3dbiblemuseum, CC BY-SA 4.0, https://github.com/EquipWorks/3dbiblemuseum-open-source
 
 **לתמונות ולסרטונים די בשורת הייחוס.** זו הרשאה נוספת מאיתנו: כל מה שמרנדרים מן הדגמים, כגון שקופית, סרטון או עמוד מודפס, אינו חייב להתפרסם לפי אותו רישיון.
 
